@@ -156,7 +156,7 @@ class _DemoPageState extends State<DemoPage> {
             final tab = entry.value;
             return ListTile(
               title: Text(
-                tab.label,
+                tab.label ?? "",
                 style: const TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w500,
