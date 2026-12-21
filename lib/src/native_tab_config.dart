@@ -2,14 +2,14 @@
 class NativeTabConfig {
   /// Creates a native tab configuration.
   const NativeTabConfig({
-    required this.label,
     required this.symbol,
+    this.label,
     String? selectedSymbol,
     this.badgeValue,
   }) : selectedSymbol = selectedSymbol ?? symbol;
 
   /// The tab's visible label.
-  final String label;
+  final String? label;
 
   /// The icon used while the tab is not selected.
   final String symbol;

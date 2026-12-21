@@ -14,8 +14,8 @@ import 'package:native_glass_navbar/src/native_tab_config.dart';
 
 /// Represents a tab item in the [NativeGlassNavBar].
 class NativeGlassNavBarItem {
-  /// The label text to display for the tab.
-  final String label;
+  /// The label text to display for the tab, when null only the symbol will be rendered.
+  final String? label;
 
   /// The SF Symbol name to use for the tab icon.
   final String symbol;
@@ -28,8 +28,8 @@ class NativeGlassNavBarItem {
 
   /// Creates a new [NativeGlassNavBarItem].
   const NativeGlassNavBarItem({
-    required this.label,
     required this.symbol,
+    this.label,
     this.selectedSymbol,
     this.badgeValue,
   });
